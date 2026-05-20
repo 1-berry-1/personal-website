@@ -1,0 +1,97 @@
+html {
+  --s: 150px; /* control the size*/
+  --c1: #ff847c;
+  --c2: #e84a5f;
+  --c3: #fecea8;
+  --c4: #99b898;
+  
+  background:
+    conic-gradient(from  45deg at 75% 75%, var(--c3) 90deg,var(--c1) 0 180deg,#0000 0),
+    conic-gradient(from -45deg at 25% 25%, var(--c3) 90deg,#0000 0),
+    conic-gradient(from -45deg at 50% 100%,#0000 180deg,var(--c3) 0),
+    conic-gradient(from -45deg,var(--c1) 90deg, var(--c2) 0 225deg,var(--c4) 0);
+  background-size: var(--s) var(--s); 
+}
+body {
+    
+    margin: 0;
+    padding: 0;
+}
+header{
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 60px;
+}
+
+.main-menu {
+    background-color: antiquewhite;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    
+    display: flex;
+    height: 50px;
+}
+
+.main-menu ul {
+    list-style-type: none;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    font-size: x-large;
+}
+
+.main-menu ul li {
+    text-align: center;
+}
+
+.main-menu ul li a {
+    color: rgb(68, 65, 65);
+    text-decoration: none;
+    text-align: center;
+}
+
+.main-menu a:hover{
+    background-color: rgb(68, 65, 65);
+    color: antiquewhite;
+    text-align: center;
+
+}
+
+
+.main-container {
+    background-color: rgb(248, 218, 180) ;
+    height: 100%vh;
+}
+#blog-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    text-align: center;
+    padding-top: 40px;
+    margin: 20px;
+}
+
+.blog-pg-post {
+    background-color: antiquewhite;
+    border: 5px solid black;
+    padding: 10px;
+}
+
+.blog-pg-post h2 {
+    margin-top: 10px;
+    margin-bottom: 1px;;
+}
+.read-more {
+    display: block;
+    text-align: right;
+}
