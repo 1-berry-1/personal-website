@@ -54,5 +54,40 @@ main {
 
 .image-container {
     display: flex;
+    justify-content: center;
     gap: 20px;
+}
+
+.digi-card{
+    background-color: rgb(186, 186, 212);
+    text-align: center;
+    position: relative;
+    padding: 15px;
+}
+
+.henna-card{
+    background-color: rgb(186, 186, 212);
+    text-align: center;
+    position: relative;
+    padding: 15px;
+}
+
+.rang-card{
+    background-color: rgb(186, 186, 212);
+    text-align: center;
+    position: relative;
+    padding: 15px;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    height: 100%;
+    width: 100%;
+    background-color: beige;
+}
+.digi-card:hover .overlay{
+    opacity: 1;
 }

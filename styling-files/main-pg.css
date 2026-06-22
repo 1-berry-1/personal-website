@@ -6,10 +6,12 @@
 
     background-color: rgb(124, 137, 112);
     border-radius: 10px;
+    width: fit-content;
 }
 
 .main-menu ul {
     display: flex;
+    justify-content: center;
     list-style-type: none;
     margin: 0;
 
@@ -21,7 +23,6 @@
 }
 
 .main-menu ul li a {
-    display:block;
     color: rgb(222,219,210);
     text-decoration: none;
 }
