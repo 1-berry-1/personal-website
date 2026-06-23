@@ -2,6 +2,8 @@ body {
     background-color: rgb(222,219,210);
     color: rgb(74,87,89);
     padding: 10px;
+    text-align: center;
+    font-family: monospace;
 }
 
 a:link{
@@ -19,12 +21,11 @@ a:hover{
 .blog-piece{
     background-color: rgb(185, 179, 164);
     border-radius: 6px;
-    padding: 20px;
+    padding: 30px;
     width: 1000px;
 
-    margin-left: 10px;
-    margin-right: 60px;
-    margin-bottom: 60px;
+    display: inline-block;
+    vertical-align: middle;
 
     font-size: larger;
 }
