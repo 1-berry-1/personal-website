@@ -1,0 +1,32 @@
+---
+const platform = ['github', 'instagram', 'YouTube'];
+const username = ['1\-berry\-1', 'artsy.leibnitz', '@diracscat'];
+const urls = [
+    'https://github.com/',
+    'https://instagram.com/',
+    'https://youtube.com/@'
+];
+---
+
+<style>
+    ul li {
+        display: inline;
+        word-spacing: 10px; 
+    }
+</style>
+<html>
+    <hr>
+    <footer>
+        The following are my socials:
+        <ul>
+            {platform.map((name, i) => (
+                <li>
+                    <a href={`${urls[i]}${username[i]}`}> &#9;
+                        {name}
+                    </a>
+                </li>
+            ))}
+        </ul>
+    </footer>
+    <hr>
+</html>
