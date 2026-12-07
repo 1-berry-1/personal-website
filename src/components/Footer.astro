@@ -8,12 +8,14 @@ const urls = [
 ];
 ---
 
+
 <style>
     ul li {
         display: inline;
         word-spacing: 10px; 
     }
 </style>
+
 <html>
     <hr>
     <footer>
@@ -21,7 +23,7 @@ const urls = [
         <ul>
             {platform.map((name, i) => (
                 <li>
-                    <a href={`${urls[i]}${username[i]}`}> &#9;
+                    <a href={`${urls[i]}${username[i]}`} target='_blank'> &#9;
                         {name}
                     </a>
                 </li>
