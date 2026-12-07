@@ -1,0 +1,32 @@
+html {
+  background-color: #fffcf2;
+  font-family: sans-serif;
+}
+
+body {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 80ch;
+  padding: 1rem;
+  line-height: 1.5;
+  color: #252422;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  margin: 1rem 0;
+  font-size: 2.5rem;
+  color: #eb5e28;
+}
+
+a {
+    color: #403d39;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ccc5b9
+}
